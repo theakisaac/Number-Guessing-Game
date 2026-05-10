@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    Poppins, "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  justify-content: center;
+  margin: auto;
+  align-items: center;
+  width: 40%;
+  display: flex;
+  background-color: rgb(23, 44, 41);
+}
+
+.container {
+  justify-content: center;
+  margin: 6rem auto;
+  background-color: rgb(200, 255, 209);
+  padding: 2rem 1.5rem;
+  border-radius: 4px;
+  box-shadow: 2px 2px 12px rgb(2, 2, 2);
+}
+
+h1 {
+  font-size: 1.3rem;
+  color: rgb(0, 46, 31);
+}
+.input-number {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.input-number label {
+  font-size: 0.7em;
+  font-weight: 500;
+}
+
+.input-number input {
+  font-size: 1em;
+  font-family: inherit;
+  padding: 0.5rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid grey;
+  background-color: transparent;
+}
+
+input.active .input-number {
+  border-color: green;
+}
+
+::placeholder {
+  color: rgb(105, 105, 105);
+  font-size: 0.6rem;
+}
+
+.btn {
+  background-color: rgb(0, 46, 31);
+  margin-top: 0.5rem;
+  color: white;
+  font-family: inherit;
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: none;
+  transition: 0.4s;
+}
+
+.btn:hover {
+  background-color: rgb(0, 112, 75);
+}
+
+.message {
+  font-size: 0.6em;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
